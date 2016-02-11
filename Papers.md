@@ -1,7 +1,3 @@
-
-
-# Papers read
-
 [An Administrator’s Guide to Internet Password Research](http://research.microsoft.com/pubs/227130/WhatsaSysadminToDo.pdf)
 
 [A fast quantum mechanical algorithm for database search](http://arxiv.org/pdf/quant-ph/9605043.pdf)
